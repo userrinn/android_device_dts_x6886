@@ -14,6 +14,10 @@ android_app {
     system_ext_specific: true,
     privileged: true,
 
+    kotlincflags: [
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+    ],
+
     static_libs: [
         "androidx.activity_activity-compose",
         "androidx.appcompat_appcompat",
